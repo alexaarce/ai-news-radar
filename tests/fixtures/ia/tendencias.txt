@@ -1,0 +1,31 @@
+{
+  "tarjetas": [
+    {
+      "titulo": "Open-weight reasoning models",
+      "resumen": "An example lab released an open-weight reasoning model aimed at inference on a single GPU, and the same release was shared on X.",
+      "evidencias": ["i1", "i4"],
+      "enlaces": [
+        "https://example.com/news/open-weight-model?utm_source=rss&utm_medium=feed",
+        "https://x.com/openai/status/1000000000000000001"
+      ]
+    },
+    {
+      "titulo": "Multimodal models on your own machine",
+      "resumen": "A blog post describes running a multimodal LLM locally with open source tools, and a short video explains what a multimodal model is in 30 seconds.",
+      "evidencias": ["i2", "i6"],
+      "enlaces": [
+        "https://blog.example.org/2026/11/30/multimodal-llm-locally/",
+        "https://www.tiktok.com/@huggingface/video/7000000000000000001"
+      ]
+    },
+    {
+      "titulo": "Agents and fine-tuning in practice",
+      "resumen": "A new benchmark measures AI agents on real tasks, while a separate post shares tips for fine-tuning a small LLM on a laptop.",
+      "evidencias": ["i3", "i5"],
+      "enlaces": [
+        "https://example.com/news/agents-benchmark",
+        "https://www.instagram.com/p/EXAMPLE0001/"
+      ]
+    }
+  ]
+}

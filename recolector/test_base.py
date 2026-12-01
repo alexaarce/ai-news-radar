@@ -58,7 +58,9 @@ class TestEsquema(unittest.TestCase):
     def test_migraciones_no_se_repiten(self):
         self.assertEqual(aplicar(self.conn), [])
         versiones = [r[0] for r in self.conn.execute("SELECT version FROM migraciones")]
-        self.assertEqual(versiones, ["001_inicial"])
+        esperadas = sorted(a.stem for a in (RAIZ / "migraciones").glob("*.sql"))
+        self.assertEqual(versiones, esperadas)
+        self.assertEqual(versiones[0], "001_inicial")
 
     def _insertar_fuente(self, id_, fecha):
         self.conn.execute(

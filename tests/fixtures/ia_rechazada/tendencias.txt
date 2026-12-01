@@ -1,0 +1,25 @@
+Here is your recap:
+```json
+{
+  "tarjetas": [
+    {
+      "titulo": "Open-weight models take over 🚀",
+      "resumen": "Open-weight reasoning models now power 40% of new apps.",
+      "evidencias": ["i1"],
+      "enlaces": ["https://example.com/news/open-weight-model?utm_source=rss&utm_medium=feed"]
+    },
+    {
+      "titulo": "A story that was never collected",
+      "resumen": "See https://unknown.example.net/scoop for the details.",
+      "evidencias": ["i99"],
+      "enlaces": ["https://unknown.example.net/scoop"]
+    },
+    {
+      "titulo": "Agents are the future",
+      "resumen": "Everyone agrees agents will replace most software.",
+      "evidencias": [],
+      "enlaces": []
+    }
+  ]
+}
+```

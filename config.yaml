@@ -68,8 +68,25 @@ palabras_clave:
       - release
       - launch
 
-# Not used yet. Provider, model and key will be read from .env in a later step.
+# AI trend summary (python -m analisis).
 ia:
-  activa: false
-  max_llamadas_por_corrida: 0
-  max_coste_usd_por_dia: 0
+  # Which provider writes the trend cards. LLM_PROVEEDOR in the environment wins over this value.
+  #   simulado   (default) reads canned answers from tests/fixtures/ia/. Never uses the network
+  #              and needs no key, so tests and the local demo work right after cloning.
+  #   claude_cli runs "claude -p" with every tool turned off; it stops if the CLI starts with tools.
+  #   openai     any OpenAI-compatible API. LLM_BASE_URL and LLM_API_KEY are read only from the
+  #              environment, never from this file. For a local Ollama:
+  #              LLM_BASE_URL=http://127.0.0.1:11434/v1 (no key needed).
+  #   manual     writes data/manual/<paso>.prompt.txt and waits for data/manual/<paso>.respuesta.txt.
+  proveedor: simulado
+  modelo: ""                 # LLM_MODELO wins; empty means the provider default (openai needs one)
+  max_candidatas: 30         # headlines sent to the model, best scored first
+  puntos_minimos: 1
+  tarjetas_min: 3
+  tarjetas_max: 5
+  timeout_segundos: 120
+  simulado:
+    carpeta: tests/fixtures/ia
+  manual:
+    carpeta: data/manual
+    espera_segundos: 0       # how long to wait for the answer file; 0 = check once and stop

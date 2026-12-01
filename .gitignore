@@ -13,6 +13,7 @@ data/*.db
 data/*.sqlite*
 data/*.db-journal
 data/salida/
+data/manual/
 data/*.json
 datos/*.json
 !datos/fuentes_estado.json

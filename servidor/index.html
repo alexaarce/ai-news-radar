@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{CSRF}}">
+  <title>AI News Radar</title>
+  <link rel="stylesheet" href="/estilos.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="marca">
+      <span class="punto" aria-hidden="true"></span>
+      <h1>AI News Radar</h1>
+    </div>
+    <nav class="pestanas" role="tablist" aria-label="Views">
+      <button role="tab" id="tab-radar" aria-controls="vista-radar" aria-selected="true" data-vista="radar">Today's radar</button>
+      <button role="tab" id="tab-tendencias" aria-controls="vista-tendencias" aria-selected="false" data-vista="tendencias" tabindex="-1">Weekly trends</button>
+      <button role="tab" id="tab-resumen" aria-controls="vista-resumen" aria-selected="false" data-vista="resumen" tabindex="-1">Summary</button>
+    </nav>
+  </header>
+
+  <p class="aviso" id="aviso-ejemplo" hidden>
+    Showing sample data. Run the collector to see real headlines.
+  </p>
+
+  <main>
+    <section id="vista-radar" role="tabpanel" aria-labelledby="tab-radar">
+      <div class="titulo-vista">
+        <h2>Today's radar</h2>
+        <p class="meta" id="radar-meta"></p>
+      </div>
+      <ol class="lista-radar" id="radar-lista"></ol>
+      <p class="vacio" id="radar-vacio" hidden>No headlines in today's radar yet.</p>
+    </section>
+
+    <section id="vista-tendencias" role="tabpanel" aria-labelledby="tab-tendencias" hidden>
+      <div class="titulo-vista">
+        <h2>Weekly trends</h2>
+        <p class="meta" id="tendencias-meta"></p>
+      </div>
+      <p class="explica">Terms that showed up in several headlines from different sources over the last 7 days. Counted, not generated.</p>
+      <table class="tabla-tendencias">
+        <thead>
+          <tr><th scope="col">Term</th><th scope="col">Headlines</th><th scope="col">Sources</th><th scope="col">Kind</th></tr>
+        </thead>
+        <tbody id="tendencias-filas"></tbody>
+      </table>
+      <p class="vacio" id="tendencias-vacio" hidden>No trends this week yet.</p>
+    </section>
+
+    <section id="vista-resumen" role="tabpanel" aria-labelledby="tab-resumen" hidden>
+      <div class="titulo-vista">
+        <h2>Summary</h2>
+        <p class="meta" id="resumen-meta"></p>
+      </div>
+      <p class="explica">Trend cards written by the configured AI provider and checked without AI: every card links only to collected headlines.</p>
+      <div class="tarjetas" id="resumen-tarjetas"></div>
+      <p class="vacio" id="resumen-vacio" hidden>No summary yet. Run <code>python -m analisis</code>.</p>
+    </section>
+
+    <p class="error" id="error" role="alert" hidden></p>
+  </main>
+
+  <footer class="pie">
+    <span>Runs locally on 127.0.0.1</span>
+    <span id="version"></span>
+  </footer>
+</body>
+</html>
