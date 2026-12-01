@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Invented feed for tests. Not real data. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Blog</title>
+  <link href="https://blog.example.org/"/>
+  <id>https://blog.example.org/</id>
+  <updated>2026-11-30T10:00:00Z</updated>
+  <entry>
+    <title>Example Lab releases an open weight reasoning model!</title>
+    <link href="https://blog.example.org/2026/11/30/open-weight-model/"/>
+    <id>https://blog.example.org/2026/11/30/open-weight-model/</id>
+    <updated>2026-11-30T09:30:00Z</updated>
+    <summary>Same story as the lab post, written by a blog.</summary>
+  </entry>
+  <entry>
+    <title>Agents benchmark: first look</title>
+    <link href="https://www.example.com/news/agents-benchmark/?utm_campaign=blog#top"/>
+    <id>https://blog.example.org/2026/11/29/agents-benchmark/</id>
+    <updated>2026-11-29T16:00:00Z</updated>
+    <summary>Links to the same benchmark page with tracking parameters.</summary>
+  </entry>
+  <entry>
+    <title>Notes on running a multimodal LLM locally</title>
+    <link href="https://blog.example.org/2026/11/30/multimodal-llm-locally/"/>
+    <id>https://blog.example.org/2026/11/30/multimodal-llm-locally/</id>
+    <updated>2026-11-30T07:00:00Z</updated>
+    <summary>Small experiments with open source tools.</summary>
+  </entry>
+</feed>

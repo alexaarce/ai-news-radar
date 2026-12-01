@@ -1,0 +1,154 @@
+{
+  "formato": "ai_news_radar.radar.v1",
+  "generado_en": "2026-11-30T12:00:00Z",
+  "fecha": "2026-11-30",
+  "corrida": {
+    "id": "3e1097f5-0753-4de5-8916-b620ca5c866a",
+    "fuentes_total": 3,
+    "fuentes_ok": 2,
+    "fuentes_error": 1,
+    "items_leidos": 9,
+    "items_nuevos": 7,
+    "repetidos_url": 1,
+    "repetidos_titulo": 1,
+    "errores": [
+      {
+        "fuente": "Example Offline",
+        "error": "ConnectionError: sin respuesta (simulada)"
+      }
+    ]
+  },
+  "radar": [
+    {
+      "id": "2560388a-a207-4d11-8920-fd83b8b892e0",
+      "titular": "Example Lab releases an open-weight reasoning model",
+      "url": "https://example.com/news/open-weight-model?utm_source=rss&utm_medium=feed",
+      "resumen": "The new model targets inference on a single GPU.",
+      "fuente": "Example AI Lab",
+      "plataforma": "web",
+      "mirada": "ia",
+      "publicado_en": "2026-11-30T08:00:00Z",
+      "puntos": 14,
+      "coincidencias": [
+        "open weight",
+        "reasoning",
+        "inference",
+        "gpu",
+        "model"
+      ]
+    },
+    {
+      "id": "9b45d267-45c7-4314-b7bd-fbbc7a04a5cf",
+      "titular": "Notes on running a multimodal LLM locally",
+      "url": "https://blog.example.org/2026/11/30/multimodal-llm-locally/",
+      "resumen": "Small experiments with open source tools.",
+      "fuente": "Example Blog",
+      "plataforma": "web",
+      "mirada": "ia",
+      "publicado_en": "2026-11-30T07:00:00Z",
+      "puntos": 12,
+      "coincidencias": [
+        "llm",
+        "open source",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "f29d6577-07ed-44ad-93ae-6bd5d9274c80",
+      "titular": "New benchmark measures AI agents on real tasks",
+      "url": "https://example.com/news/agents-benchmark",
+      "resumen": "A shared benchmark for agents that browse and write code.",
+      "fuente": "Example AI Lab",
+      "plataforma": "web",
+      "mirada": "ia",
+      "publicado_en": "2026-11-29T15:00:00Z",
+      "puntos": 12,
+      "coincidencias": [
+        "ai agents",
+        "benchmark",
+        "ai"
+      ]
+    },
+    {
+      "id": "f99ea056-ebaf-473e-8ec1-c7ef540354c9",
+      "titular": "A new open-weight reasoning model is available for developers today.",
+      "url": "https://x.com/openai/status/1000000000000000001",
+      "resumen": "A new open-weight reasoning model is available for developers today.",
+      "fuente": "@openai (x)",
+      "plataforma": "x",
+      "mirada": "ia",
+      "publicado_en": "2026-11-30T09:00:00Z",
+      "puntos": 10,
+      "coincidencias": [
+        "open weight",
+        "reasoning",
+        "model"
+      ]
+    },
+    {
+      "id": "d2dbba78-48d5-41fa-ae72-89a45a13bc0b",
+      "titular": "Three tips to fine-tuning a small LLM on your laptop.",
+      "url": "https://www.instagram.com/p/EXAMPLE0001/",
+      "resumen": "Three tips to fine-tuning a small LLM on your laptop.",
+      "fuente": "@huggingface (instagram)",
+      "plataforma": "instagram",
+      "mirada": "ia",
+      "publicado_en": "2026-11-29T18:30:00Z",
+      "puntos": 10,
+      "coincidencias": [
+        "llm",
+        "fine tuning"
+      ]
+    },
+    {
+      "id": "4e27a228-a8c4-4923-a295-cda9a093b6a8",
+      "titular": "What is a multimodal AI model, explained in 30 seconds.",
+      "url": "https://www.tiktok.com/@huggingface/video/7000000000000000001",
+      "resumen": "What is a multimodal AI model, explained in 30 seconds.",
+      "fuente": "@huggingface (tiktok)",
+      "plataforma": "tiktok",
+      "mirada": "ia",
+      "publicado_en": "2026-11-29T12:00:00Z",
+      "puntos": 8,
+      "coincidencias": [
+        "multimodal",
+        "ai",
+        "model"
+      ]
+    }
+  ],
+  "tendencias": {
+    "semana_inicio": "2026-11-24",
+    "semana_fin": "2026-11-30",
+    "terminos": [
+      {
+        "termino": "llm",
+        "origen": "palabra_clave",
+        "menciones": 2,
+        "fuentes_distintas": 2,
+        "ejemplo_item_id": "9b45d267-45c7-4314-b7bd-fbbc7a04a5cf"
+      },
+      {
+        "termino": "multimodal",
+        "origen": "palabra_clave",
+        "menciones": 2,
+        "fuentes_distintas": 2,
+        "ejemplo_item_id": "9b45d267-45c7-4314-b7bd-fbbc7a04a5cf"
+      },
+      {
+        "termino": "open weight",
+        "origen": "palabra_clave",
+        "menciones": 2,
+        "fuentes_distintas": 2,
+        "ejemplo_item_id": "2560388a-a207-4d11-8920-fd83b8b892e0"
+      },
+      {
+        "termino": "reasoning",
+        "origen": "palabra_clave",
+        "menciones": 2,
+        "fuentes_distintas": 2,
+        "ejemplo_item_id": "2560388a-a207-4d11-8920-fd83b8b892e0"
+      }
+    ]
+  }
+}

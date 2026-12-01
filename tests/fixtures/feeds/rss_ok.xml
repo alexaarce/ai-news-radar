@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Invented feed for tests. Not real data. -->
+<rss version="2.0">
+  <channel>
+    <title>Example AI Lab</title>
+    <link>https://example.com/</link>
+    <description>Invented news feed for tests</description>
+    <item>
+      <title>Example Lab releases an open-weight reasoning model</title>
+      <link>https://example.com/news/open-weight-model?utm_source=rss&amp;utm_medium=feed</link>
+      <description>&lt;p&gt;The new model targets &lt;b&gt;inference&lt;/b&gt; on a single GPU.&lt;/p&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>New benchmark measures AI agents on real tasks</title>
+      <link>https://example.com/news/agents-benchmark</link>
+      <description>A shared benchmark for agents that browse and write code.</description>
+      <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quarterly office update</title>
+      <link>https://example.com/news/office-update</link>
+      <description>Nothing about models here.</description>
+      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>An old LLM post outside the window</title>
+      <link>https://example.com/news/old-post</link>
+      <description>Too old to keep.</description>
+      <pubDate>Thu, 01 Oct 2026 10:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

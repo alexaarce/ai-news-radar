@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local database and collected data
+data/*.db
+data/*.sqlite*
+data/*.db-journal
+data/salida/
+data/*.json
+datos/*.json
+!datos/fuentes_estado.json
+datos/*.js
+copias/
+
+# Social network exports: only the invented example is versioned
+entradas/*
+!entradas/ejemplo/
+
+# Logs
+*.log

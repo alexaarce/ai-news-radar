@@ -1,0 +1,9 @@
+{
+  "formato": "ai_news_radar.fuentes_estado.v1",
+  "fuentes": [
+    {"nombre": "Example AI Lab", "url": "https://example.com/feed.xml", "estado": "aprobada"},
+    {"nombre": "Example Blog", "url": "https://blog.example.org/atom.xml", "estado": "aprobada"},
+    {"nombre": "Example Offline", "url": "https://offline.example.net/feed.xml", "estado": "aprobada"},
+    {"nombre": "Example Pending", "url": "https://pending.example.net/feed.xml", "estado": "en_revision"}
+  ]
+}

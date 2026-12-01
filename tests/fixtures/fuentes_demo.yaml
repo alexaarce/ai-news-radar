@@ -1,0 +1,47 @@
+# Invented sources for tests and for "python -m recolector --demo".
+# "fixture" names the file in tests/fixtures/feeds/ that stands in for the download.
+# A source without "fixture" simulates a source that does not answer.
+
+fuentes:
+  - nombre: Example AI Lab
+    url: https://example.com/feed.xml
+    tipo: rss
+    angulo: lanzamientos
+    categoria: laboratorio
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+    fixture: rss_ok.xml
+
+  - nombre: Example Blog
+    url: https://blog.example.org/atom.xml
+    tipo: atom
+    angulo: practica
+    categoria: blog
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+    fixture: atom_ok.xml
+
+  - nombre: Example Offline
+    url: https://offline.example.net/feed.xml
+    tipo: rss
+    angulo: actualidad
+    categoria: medio
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: Example Pending
+    url: https://pending.example.net/feed.xml
+    tipo: rss
+    angulo: actualidad
+    categoria: medio
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+    fixture: rss_ok.xml

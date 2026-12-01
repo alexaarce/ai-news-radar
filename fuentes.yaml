@@ -1,0 +1,103 @@
+# Sample AI news sources (public RSS/Atom feeds).
+# Only sources marked "aprobada" in datos/fuentes_estado.json are collected.
+
+fuentes:
+  - nombre: OpenAI
+    url: https://openai.com/news/rss.xml
+    tipo: rss
+    angulo: lanzamientos
+    categoria: laboratorio
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: Google AI
+    url: https://blog.google/technology/ai/rss/
+    tipo: rss
+    angulo: lanzamientos
+    categoria: laboratorio
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: Hugging Face
+    url: https://huggingface.co/blog/feed.xml
+    tipo: rss
+    angulo: open source
+    categoria: plataforma
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: The Verge IA
+    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    tipo: atom
+    angulo: actualidad
+    categoria: medio
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: TechCrunch IA
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    tipo: rss
+    angulo: negocio
+    categoria: medio
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: MIT Technology Review IA
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed/
+    tipo: rss
+    angulo: analisis
+    categoria: medio
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: Ollama Blog
+    url: https://ollama.com/blog/rss.xml
+    tipo: rss
+    angulo: modelos locales
+    categoria: plataforma
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: Simon Willison
+    url: https://simonwillison.net/atom/everything/
+    tipo: atom
+    angulo: practica
+    categoria: blog
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: Import AI
+    url: https://importai.substack.com/feed
+    tipo: rss
+    angulo: investigacion
+    categoria: newsletter
+    idioma: en
+    pais: us
+    mirada: ia
+    plataforma: web
+
+  - nombre: EU AI Act Newsletter
+    url: https://artificialintelligenceact.substack.com/feed
+    tipo: rss
+    angulo: regulacion
+    categoria: newsletter
+    idioma: en
+    pais: eu
+    mirada: ia
+    plataforma: web

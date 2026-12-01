@@ -1,0 +1,40 @@
+{
+  "formato": "ai_news_radar.redes.v1",
+  "nota": "Invented posts for tests. Not real data.",
+  "publicaciones": [
+    {
+      "plataforma": "x",
+      "cuenta": "@exampleailab",
+      "url": "https://x.com/exampleailab/status/2000000000000000001",
+      "texto": "Sample: our new LLM is out today\nSecond line with more detail.",
+      "publicado_en": "2026-11-30T10:00:00Z"
+    },
+    {
+      "plataforma": "TikTok",
+      "cuenta": "exampleailab",
+      "url": "https://www.tiktok.com/@exampleailab/video/7000000000000000002",
+      "texto": "Sample: generative AI in 30 seconds",
+      "publicado_en": "2026-11-29T10:00:00Z"
+    },
+    {
+      "plataforma": "myspace",
+      "cuenta": "exampleailab",
+      "url": "https://example.com/post/3",
+      "texto": "Unknown platform",
+      "publicado_en": "2026-11-29T10:00:00Z"
+    },
+    {
+      "plataforma": "instagram",
+      "cuenta": "exampleailab",
+      "texto": "No url here",
+      "publicado_en": "2026-11-29T10:00:00Z"
+    },
+    {
+      "plataforma": "instagram",
+      "cuenta": "exampleailab",
+      "url": "https://www.instagram.com/p/EXAMPLEOLD/",
+      "texto": "Sample: an old post outside the window",
+      "publicado_en": "2026-09-01T10:00:00Z"
+    }
+  ]
+}

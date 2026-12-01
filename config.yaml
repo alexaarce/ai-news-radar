@@ -1,0 +1,75 @@
+# ai-news-radar configuration. No secrets here: keys live in .env (see .env.example).
+
+radar:
+  ventana_dias: 7            # only headlines from the last N days are kept
+  horas_radar: 36            # the daily radar looks at what was published in these hours
+  max_items_radar: 25        # cap of headlines in the daily radar
+  max_por_fuente: 4          # cap per source inside the daily radar
+  max_items_por_fuente: 40   # cap of entries read from each feed
+  puntos_minimos: 1          # headlines below this score stay out of the radar
+  timeout_segundos: 15       # time limit for each source request
+  umbral_titulo: 0.85        # similarity (0-1) to treat two titles as the same story
+
+tendencias:
+  min_menciones: 2           # a term needs at least this many headlines...
+  min_fuentes: 2             # ...from at least this many different sources
+  max_terminos: 15
+  peso_minimo: 2             # keywords lighter than this (like "ai") are too generic to be a trend
+
+redes:
+  carpeta: entradas          # relative to the project; JSON exports of social posts
+  incluir_ejemplo: false     # true reads entradas/ejemplo/ too
+
+# Generic AI keywords. A match in the title counts double.
+palabras_clave:
+  - peso: 3
+    palabras:
+      - inteligencia artificial
+      - artificial intelligence
+      - llm
+      - llms
+      - large language model
+      - modelo de lenguaje
+      - generative ai
+      - ia generativa
+      - ai agent
+      - ai agents
+      - agentes de ia
+      - foundation model
+  - peso: 2
+    palabras:
+      - open source
+      - open weights
+      - open-weight
+      - benchmark
+      - reasoning
+      - multimodal
+      - fine-tuning
+      - inference
+      - rag
+      - ai act
+      - regulation
+      - regulacion
+      - safety
+      - alignment
+      - gpu
+  - peso: 1
+    palabras:
+      - ai
+      - ia
+      - model
+      - models
+      - modelo
+      - chatbot
+      - machine learning
+      - aprendizaje automatico
+      - dataset
+      - research
+      - release
+      - launch
+
+# Not used yet. Provider, model and key will be read from .env in a later step.
+ia:
+  activa: false
+  max_llamadas_por_corrida: 0
+  max_coste_usd_por_dia: 0

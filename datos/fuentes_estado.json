@@ -1,0 +1,15 @@
+{
+  "formato": "ai_news_radar.fuentes_estado.v1",
+  "fuentes": [
+    {"nombre": "OpenAI", "url": "https://openai.com/news/rss.xml", "estado": "aprobada"},
+    {"nombre": "Google AI", "url": "https://blog.google/technology/ai/rss/", "estado": "aprobada"},
+    {"nombre": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "estado": "aprobada"},
+    {"nombre": "The Verge IA", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "estado": "aprobada"},
+    {"nombre": "TechCrunch IA", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "estado": "aprobada"},
+    {"nombre": "MIT Technology Review IA", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/", "estado": "aprobada"},
+    {"nombre": "Ollama Blog", "url": "https://ollama.com/blog/rss.xml", "estado": "aprobada"},
+    {"nombre": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "estado": "aprobada"},
+    {"nombre": "Import AI", "url": "https://importai.substack.com/feed", "estado": "aprobada"},
+    {"nombre": "EU AI Act Newsletter", "url": "https://artificialintelligenceact.substack.com/feed", "estado": "aprobada"}
+  ]
+}
